@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Viaoda+Libre&family=Imprima&display=swap');
+
+@import "tailwindcss";
+
+html {
+  margin: 0;
+  padding: 0;
+  scroll-behavior: auto;
+  scrollbar-gutter: stable;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: #0a0608;
+  font-family: 'Imprima', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+@keyframes bobUp {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
